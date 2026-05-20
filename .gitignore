@@ -1,0 +1,7 @@
+*.xlsx
+*.csv
+*.pdf
+*.tmp
+qa.html
+fix_qa.js
+.claude/
